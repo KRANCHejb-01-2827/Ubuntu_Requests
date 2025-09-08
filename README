@@ -1,0 +1,31 @@
+# Ubuntu Image Fetcher
+
+A mindful Python tool for downloading images from the web with respect, safety, and Ubuntu spirit.  
+
+This program:
+- Prompts you for one or more image URLs (comma-separated).  
+- Creates a `Fetched_Images` directory automatically.  
+- Downloads each image safely, checking that it is indeed an image.  
+- Avoids duplicates using SHA256 hashing.  
+- Generates safe filenames (or preserves original ones when available).  
+- Handles network errors gracefully with clear feedback.  
+
+---
+
+## ✨ Features
+- Multiple URLs handled at once  
+- Duplicate image prevention  
+- Safe file management with unique filenames  
+- Respectful HTTP requests with headers  
+- Ubuntu values: community, respect, and mindful coding  
+
+---
+
+## 📦 Requirements
+- Python **3.8+** (tested up to Python 3.13)  
+- [Requests](https://pypi.org/project/requests/) library  
+
+Install dependencies with:
+
+```bash
+pip install requests
